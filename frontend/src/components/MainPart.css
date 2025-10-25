@@ -6,22 +6,32 @@ section {
 .heading-experience{
     color: black;
     margin: auto;
-    font-size: 30px;
+    font-size: 25px;
     text-align: center;
 }
 
 .headings-below-experience{
     display: flex;
     font-size: 20px;
+    text-align: center;
     justify-content: space-around;
+    margin-left: 20px;
+    /* border: 2px solid lightsalmon */
 }
 
-.frontend-and-backend-container{
+
+.headings-below-experience :nth-child(2){ /*this is the h3 named Backend*/
+    margin-left: 100px
+} 
+
+.frontendBackendAndDataLayer-container{
     display: grid;
+    justify-content: center;
+    align-content: center;
     margin: 10px;
     padding: 10px;
-    border: 2px solid fuchsia;
-    grid-template-columns: 1fr 1fr;
+    /* border: 2px solid fuchsia; */
+    grid-template-columns: 1fr 1fr 1fr;
 }
 
 /*container frontend logos*/
@@ -31,6 +41,21 @@ section {
     border: 2px solid red;
     margin: 5px;
     grid-gap: 10px;
+}
+
+/*container backend-logos*/
+.backend-logos{
+    display: grid;
+    margin: 5px;
+    grid-template-columns: 1fr 1fr;
+    border: 2px solid green;
+}
+
+.apiAndDataLayer-logos{
+    display: grid;
+    margin: 5px;
+    grid-template-columns: 1fr 1fr;
+    border: 2px solid black;
 }
 
 .frontend-logos img{
@@ -44,14 +69,6 @@ section {
     object-fit: cover;
 }
 
-/*container backend-logos*/
-.backend-logos{
-    display: grid;
-    margin: 5px;
-    grid-template-columns: 1fr 1fr;
-    border: 2px solid green;
-}
-
 .backend-logos img{
     width: 150px;
     height: 150px;
@@ -62,3 +79,15 @@ section {
     margin-bottom: 10px;
     object-fit: cover;
 }
+
+.apiAndDataLayer-logos img {
+    width: 150px;
+    height: 150px;
+    /* border: 2px solid lightseagreen; */
+    padding: 5px; 
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    object-fit: cover;
+}
+

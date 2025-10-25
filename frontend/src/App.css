@@ -15,13 +15,14 @@
     margin: auto;
 }
 
-/*......................SECTION NAV..................*/
+/*......................NAV SECTION..................*/
 nav {
-    display: flex;
+    display: grid;
     justify-content: center;
     align-items: center;
+    grid-template-columns: 1fr 1fr 1fr;
     height: 200px;
-    width: 100%;
+    margin: 10px;
     /* overflow: hidden; */
     /* background-image: url('../assets/navBackgroundImage.jpg');  */
     border: 4px solid orange;  
@@ -32,7 +33,53 @@ nav {
     height: 180px;
     object-fit: cover;
     border-radius: 50%;
-    border: 2px solid black
+    margin-left: 120px;
 }
+
+.title-nav{
+    font-size: 35px;
+    text-align: center;
+    margin-left: 21px;
+    max-width: 450px;
+}
+
+.nav-links{
+    display: flex;
+    justify-content: center;
+    max-width: 350px;
+    margin-left: 60px;
+    list-style: none;
+    border: 2px solid pink;
+}
+
+/*......................PROJECTS SECTION....................*/
+.container-projects{
+    display: block;
+    justify-content: center;
+    border: 2px solid lightskyblue;
+    margin: 10px;
+}
+
+.heading-projects{
+    text-align: center;
+}
+
+p {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.projects-links{
+    list-style: none;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.blogListApp-pic{
+    width: 200px;
+    height: auto;
+}
+
+
 
 

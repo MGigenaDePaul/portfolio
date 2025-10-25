@@ -7,7 +7,7 @@ import nodeLogo from '../assets/nodeLogo.png'
 import expressLogo from '../assets/expressLogo.png'
 import mongoDBLogo from '../assets/mongoDBLogo.png'
 import jwtLogo from '../assets/jwtLogo.png'
-
+import graphql from '../assets/GraphQlpic.png'
 import './MainPart.css'
 
 const MainSection = () => {
@@ -17,20 +17,24 @@ const MainSection = () => {
             <div className="headings-below-experience">
             <h3>Frontend</h3>
             <h3>Backend</h3>
+            <h3>Api & Data Layer</h3>
             </div>
-            <div className="frontend-and-backend-container">
+            <div className="frontendBackendAndDataLayer-container">
                 <div className="frontend-logos">
-                <img src={htmlLogo} alt='html-logo'/>
-                <img src={cssLogo} alt='css-logo'/>
-                <img src={javascript} alt='javascript-logo'/>
-                <img src={reactLogo} alt="react-logo"/>
-                <img src={reduxLogo} alt="redux-logo"/>
+                    <img src={htmlLogo} alt='html-logo'/>
+                    <img src={cssLogo} alt='css-logo'/>
+                    <img src={javascript} alt='javascriptlogo'/>
+                    <img src={reactLogo} alt="react-logo"/>
+                    <img src={reduxLogo} alt="redux-logo"/>
                 </div>
                 <div className="backend-logos">
-                <img src={nodeLogo} alt="node-logo"/>
-                <img src={expressLogo} alt="express-logo"/>
-                <img src={mongoDBLogo} alt="mongoDB-logo"/>
-                <img src={jwtLogo} alt="jwt-logo"/>
+                    <img src={nodeLogo} alt="node-logo"/>
+                    <img src={expressLogo} alt="express-logo"/>
+                    <img src={mongoDBLogo} alt="mongoDB-logo"/>
+                    <img src={jwtLogo} alt="jwt-logo"/>
+                </div>
+                <div className="apiAndDataLayer-logos">
+                    <img src={graphql} alt="graphql-logo" />
                 </div>
             </div>
         </section>
