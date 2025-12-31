@@ -5,24 +5,71 @@ import FaceLogo from './assets/cvpic1edited.jpg'
 import './components/Projects'
 import './App.css'  
 
-import { Link, Routes, Route } from 'react-router-dom'
-const App = () => {
+import { Link, Routes, Route, useLocation } from 'react-router-dom'
 
-  const margin = {
-      margin: '10px'
-  }
+const App = () => {
+  const location = useLocation();
+
   return (
     <div className="global-container">
-      <nav>
-        <img className="face-logo" src={FaceLogo} alt="my-face"/>
-        <h1 className="title-nav">Miqueas Gigena</h1>
+      <nav className="main-nav">
+        <div className="nav-left">
+          <div className="profile-section">
+            <img className="face-logo" src={FaceLogo} alt="Miqueas Gigena"/>
+            <div className="profile-info">
+              <h1 className="profile-name">Miqueas Gigena</h1>
+              <p className="profile-tagline">Full Stack Developer</p>
+            </div>
+          </div>
+        </div>
+        
         <ul className="nav-links">
-          <li><Link style={margin} to="/">Home</Link></li>
-          <li><Link style={margin} to="/projects">Projects</Link></li>
-          <li><Link style={margin} to="/about">About</Link></li>
-          <li><Link style={margin} to="/contact">Contact</Link></li>
+          <li>
+            <Link 
+              to="/" 
+              className={`nav-link ${location.pathname === '/' ? 'active' : ''}`}
+            >
+              <span className="nav-icon">🏠</span>
+              <span className="nav-text">Home</span>
+            </Link>
+          </li>
+          <li>
+            <Link 
+              to="/projects" 
+              className={`nav-link ${location.pathname === '/projects' ? 'active' : ''}`}
+            >
+              <span className="nav-icon">💼</span>
+              <span className="nav-text">Projects</span>
+            </Link>
+          </li>
+          <li>
+            <Link 
+              to="/about" 
+              className={`nav-link ${location.pathname === '/about' ? 'active' : ''}`}
+            >
+              <span className="nav-icon">👤</span>
+              <span className="nav-text">About</span>
+            </Link>
+          </li>
+          <li>
+            <Link 
+              to="/contact" 
+              className={`nav-link ${location.pathname === '/contact' ? 'active' : ''}`}
+            >
+              <span className="nav-icon">📧</span>
+              <span className="nav-text">Contact</span>
+            </Link>
+          </li>
         </ul>
+
+        {/* Mobile menu button */}
+        <button className="mobile-menu-button" aria-label="Toggle menu">
+          <span className="hamburger-line"></span>
+          <span className="hamburger-line"></span>
+          <span className="hamburger-line"></span>
+        </button>
       </nav>
+
       <Routes>
         <Route path="/" element={<MainPart />}/>
         <Route path="/projects" element={<Projects />} />
@@ -31,4 +78,5 @@ const App = () => {
     </div>
   )
 }
+
 export default App

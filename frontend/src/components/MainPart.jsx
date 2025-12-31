@@ -12,30 +12,95 @@ import './MainPart.css'
 
 const MainSection = () => {
     return (
-        <section>
+        <section className="experience-section">
             <h2 className="heading-experience">Experience</h2>
-            <div className="headings-below-experience">
-            <h3>Frontend</h3>
-            <h3>Backend</h3>
-            <h3>Api & Data Layer</h3>
+            
+            <div className="tech-stack-container">
+                {/* Frontend Section */}
+                <div className="tech-category frontend-category">
+                    <div className="category-header">
+                        <div className="category-icon">⚛</div>
+                        <h3 className="category-title">Frontend</h3>
+                    </div>
+                    <div className="tech-grid">
+                        <div className="tech-item" data-tech="HTML5">
+                            <img src={htmlLogo} alt='HTML5'/>
+                            <span className="tech-label">HTML</span>
+                        </div>
+                        <div className="tech-item" data-tech="CSS3">
+                            <img src={cssLogo} alt='CSS3'/>
+                            <span className="tech-label">CSS</span>
+                        </div>
+                        <div className="tech-item" data-tech="JavaScript">
+                            <img src={javascript} alt='JavaScript'/>
+                            <span className="tech-label">JavaScript</span>
+                        </div>
+                        <div className="tech-item" data-tech="React">
+                            <img src={reactLogo} alt="React"/>
+                            <span className="tech-label">React</span>
+                        </div>
+                        <div className="tech-item" data-tech="Redux">
+                            <img src={reduxLogo} alt="Redux"/>
+                            <span className="tech-label">Redux</span>
+                        </div>
+                    </div>
+                </div>
+
+                {/* Backend Section */}
+                <div className="tech-category backend-category">
+                    <div className="category-header">
+                        <div className="category-icon">⚙</div>
+                        <h3 className="category-title">Backend</h3>
+                    </div>
+                    <div className="tech-grid">
+                        <div className="tech-item" data-tech="Node.js">
+                            <img src={nodeLogo} alt="Node.js"/>
+                            <span className="tech-label">Node.js</span>
+                        </div>
+                        <div className="tech-item" data-tech="Express">
+                            <img src={expressLogo} alt="Express"/>
+                            <span className="tech-label">Express</span>
+                        </div>
+                        <div className="tech-item" data-tech="MongoDB">
+                            <img src={mongoDBLogo} alt="MongoDB"/>
+                            <span className="tech-label">MongoDB</span>
+                        </div>
+                        <div className="tech-item" data-tech="JWT">
+                            <img src={jwtLogo} alt="JWT"/>
+                            <span className="tech-label">JWT</span>
+                        </div>
+                    </div>
+                </div>
+
+                {/* API & Data Layer Section */}
+                <div className="tech-category api-category">
+                    <div className="category-header">
+                        <div className="category-icon">🔗</div>
+                        <h3 className="category-title">API & Data Layer</h3>
+                    </div>
+                    <div className="tech-grid">
+                        <div className="tech-item" data-tech="GraphQL">
+                            <img src={graphql} alt="GraphQL" />
+                            <span className="tech-label">GraphQL</span>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div className="frontendBackendAndDataLayer-container">
-                <div className="frontend-logos">
-                    <img src={htmlLogo} alt='html-logo'/>
-                    <img src={cssLogo} alt='css-logo'/>
-                    <img src={javascript} alt='javascriptlogo'/>
-                    <img src={reactLogo} alt="react-logo"/>
-                    <img src={reduxLogo} alt="redux-logo"/>
-                </div>
-                <div className="backend-logos">
-                    <img src={nodeLogo} alt="node-logo"/>
-                    <img src={expressLogo} alt="express-logo"/>
-                    <img src={mongoDBLogo} alt="mongoDB-logo"/>
-                    <img src={jwtLogo} alt="jwt-logo"/>
-                </div>
-                <div className="apiAndDataLayer-logos">
-                    <img src={graphql} alt="graphql-logo" />
-                </div>
+
+            {/* Connection Lines Decoration */}
+            <div className="connections-overlay">
+                <svg className="connection-svg" viewBox="0 0 1000 600" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="lineGradient1" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stopColor="#0066ff" stopOpacity="0.1"/>
+                            <stop offset="50%" stopColor="#0066ff" stopOpacity="0.4"/>
+                            <stop offset="100%" stopColor="#0066ff" stopOpacity="0.1"/>
+                        </linearGradient>
+                    </defs>
+                    {/* These are decorative connection lines between sections */}
+                    <path d="M 250 300 Q 350 250, 450 300" stroke="url(#lineGradient1)" strokeWidth="2" fill="none" className="connection-line"/>
+                    <path d="M 550 300 Q 650 250, 750 300" stroke="url(#lineGradient1)" strokeWidth="2" fill="none" className="connection-line"/>
+                </svg>
             </div>
         </section>
     )
